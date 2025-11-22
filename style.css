@@ -6,16 +6,15 @@
 }
 
 body {
-    background: lightblue;
+    background: #faf3e6;
     line-height: 1.7;
-    color: black;
+    color: #333333;
     padding: 20px 0;
 }
 
 nav ul {
     list-style: none;
     display: flex;
-    justify-content: center;
     gap: 25px;
 }
 
@@ -37,7 +36,7 @@ header h1 {
 }
 
 h2 {
-    color: lightsalmon;
+    color: #ff8c7e;
 }
 
 footer {
@@ -46,7 +45,7 @@ footer {
 }
 
 section {
-    background: white;
+    background: #ffffff;
     margin: 40px auto;
     padding: 30px;
     width: 80%;
@@ -75,12 +74,21 @@ input, textarea, button {
 }
 
 button {
-    background-color: lightsalmon;
+    background-color: #ff8c7e;
     border: none;
-    color: white;
+    color: #ffffff;
     cursor: pointer;
 }
 
 button:hover {
-    background-color: darkorange;
+    background-color: #ff5a3c;
+}
+
+a {
+    color: #ff8c7e;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ff5a3c;
 }
